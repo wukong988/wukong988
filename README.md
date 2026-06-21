@@ -135,6 +135,7 @@ Built on top of [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claud
 <tr><td><b>🤝 Open to</b></td><td>Interesting collaborations & ideas around AI agents / engineering tooling</td></tr>
 <tr><td><b>📍 Location</b></td><td>Guangzhou</td></tr>
 <tr><td><b>💬 Telegram</b></td><td>@Sue_muyu</td></tr>
+<tr><td><b>💚 WeChat</b></td><td>sueyj_258</td></tr>
 <tr><td><b>🏷 Keywords</b></td><td>AI Agent Platform · LangChain · SU-CCB · Spring Cloud · Production-grade</td></tr>
 </table>
 
