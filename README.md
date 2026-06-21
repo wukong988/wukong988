@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🟢_Open_to-AI_Agent_Architect_/_AI_Application_Lead-2ea44f?style=for-the-badge"/>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Java-7%2B%20yrs-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Role-Tech%20Lead-0A66C2?style=flat-square"/>
   <img src="https://img.shields.io/badge/AI_Agent_Platform-Production-412991?style=flat-square&logo=openai&logoColor=white"/>
@@ -24,7 +20,7 @@
 
 > I build AI Agent platforms **for** enterprises, and I build **tooling for the agents** that build them.
 
-- 🏗 **Creator of [SU-CCB](https://github.com/SU-CCB)** — An open-source Claude + Codex multi-AI collaboration framework that treats AI collaboration as an **engineering management problem**, not "smart autocomplete"
+- 🏗 **Creator of [SU-CCB](https://github.com/Im-Sue/SU-CCB)** — An open-source **Claude + Codex** multi-AI collaboration framework that treats AI collaboration as an **engineering management problem**, not "smart autocomplete". Four repos: protocol kernel, Claude plugin, Codex skills, and a visual console.
 - 🤖 **AI Agent Platform Tech Lead** — Leading a production multi-scenario Agent platform (LangChain · Workflow · Multi-tool orchestration · Runtime governance) for customer service and operations
 - 🧱 **7+ yrs solid Java backend** — Spring Boot / Spring Cloud / Spring Security across SaaS, government platforms, IoT systems
 - 👥 **3 yrs leading dev teams** — 0→1 tech stack building · architecture decisions · cross-functional coordination · PMP certified
@@ -36,31 +32,34 @@
 ### 🎯 Featured: SU-CCB Framework
 
 <p>
-  <a href="https://github.com/SU-CCB/su-ccb-claude-plugin">
+  <a href="https://github.com/Im-Sue/su-ccb-claude-plugin">
     <img src="https://img.shields.io/badge/SU--CCB-Claude_Plugin-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   </a>
-  <a href="https://github.com/SU-CCB/su-ccb-codex-skills">
+  <a href="https://github.com/Im-Sue/su-ccb-codex-skills">
     <img src="https://img.shields.io/badge/SU--CCB-Codex_Skills-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Im-Sue/SU-Oriel">
+    <img src="https://img.shields.io/badge/SU--CCB-Oriel_Console-2ea44f?style=for-the-badge&logo=react&logoColor=white"/>
   </a>
 </p>
 
-**SU-CCB** (Claude + Codex Collaboration Framework) establishes design-execution separation, approval gates, multi-round consultation, and structured contracts between Claude and Codex — turning multi-AI coding from a vibe into a disciplined engineering workflow.
+**SU-CCB** (Claude + Codex Collaboration Framework) puts two agents under one protocol: **Claude decides** (requirements, design, task breakdown, review) and **Codex executes** (implementation, verification, receipts), with approval gates on the high-risk steps and an audit trail in the repo — turning multi-AI coding from a vibe into a disciplined engineering workflow.
 
 ```
-User → /su:plan → Claude designs + consults Codex → /su:dispatch → Codex executes
-                                                                        │
-User ← /su:archive ← Claude reviews ← completion hook ← receipt ────────┘
+/ccb:su-flow  ─▶  Requirement → Design → Breakdown  ──▶  Dispatch → Execute → Review → Archive
+                  · Claude designs, consults Codex        · Codex executes · Claude reviews · archived
+                  · 🔴 / 🟡 / 🟢 approval gates on the high-risk steps
 ```
 
 **Core principles** — Role Separation · Approval Gates (Red/Yellow/Green) · Multi-Round Consultation · Structured Contracts (Ask / Receipt / Consult / Bounceback) · Graceful Degradation
 
 **Install**:
 ```bash
-/plugin marketplace add SU-CCB/su-ccb-claude-plugin
+/plugin marketplace add Im-Sue/su-ccb-claude-plugin
 /plugin install ccb@SU-CCB
 ```
 
-Built on top of [bfly123/claude_code_bridge](https://github.com/bfly123/claude_code_bridge), with optional integration of [SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework) and [Superpowers](https://github.com/obra/superpowers).
+Built on top of [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) — a visible multi-agent TUI runtime — with optional integration of [SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework) and [Superpowers](https://github.com/obra/superpowers).
 
 ---
 
@@ -110,8 +109,10 @@ Built on top of [bfly123/claude_code_bridge](https://github.com/bfly123/claude_c
 
 ### 🌟 Open-Source Projects
 
-- 🔥 **[SU-CCB/su-ccb-claude-plugin](https://github.com/SU-CCB/su-ccb-claude-plugin)** `Shell` — Claude Code Plugin with `/su:*` commands
-- 🧩 **[SU-CCB/su-ccb-codex-skills](https://github.com/SU-CCB/su-ccb-codex-skills)** `Shell` — Codex Skill Pack with structured contracts
+- 🔥 **[Im-Sue/SU-CCB](https://github.com/Im-Sue/SU-CCB)** — Claude + Codex engineering-collaboration framework (umbrella: docs + protocol kernel + cross-repo binding)
+- 🧩 **[Im-Sue/su-ccb-claude-plugin](https://github.com/Im-Sue/su-ccb-claude-plugin)** `Shell` — Claude Code plugin, `/ccb:su-*` commands + 7-node workflow
+- 🧩 **[Im-Sue/su-ccb-codex-skills](https://github.com/Im-Sue/su-ccb-codex-skills)** `Shell` — Codex skill pack with structured contracts
+- 🖥 **[Im-Sue/SU-Oriel](https://github.com/Im-Sue/SU-Oriel)** `TypeScript` — Read-only console / cockpit for the framework (React 19 + Fastify + Prisma)
 - 🎙 **[realtime_translator](https://github.com/Im-Sue/realtime_translator)** `Python` `44⭐` — Real-time Chinese↔English meeting interpreter
 - 💎 **[Pelago](https://github.com/Im-Sue/Pelago)** `TypeScript` — Next-Gen Isolated Lending Protocol on Solana
 - 🗳 **[ZKVote](https://github.com/Im-Sue/ZKVote)** `Solidity` — Anonymous voting contract based on ZK
@@ -131,8 +132,8 @@ Built on top of [bfly123/claude_code_bridge](https://github.com/bfly123/claude_c
 ### 📫 Let's Talk
 
 <table>
-<tr><td><b>🟢 Open to roles</b></td><td>AI Agent Architect · AI Application Lead · Senior Java (AI-oriented) · Tech Lead</td></tr>
-<tr><td><b>📍 Location</b></td><td>Guangzhou · open to Guangzhou / Shenzhen</td></tr>
+<tr><td><b>🤝 Open to</b></td><td>Interesting collaborations & ideas around AI agents / engineering tooling</td></tr>
+<tr><td><b>📍 Location</b></td><td>Guangzhou</td></tr>
 <tr><td><b>💬 Telegram</b></td><td>@Sue_muyu</td></tr>
 <tr><td><b>🏷 Keywords</b></td><td>AI Agent Platform · LangChain · SU-CCB · Spring Cloud · Production-grade</td></tr>
 </table>
