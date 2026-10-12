@@ -1,7 +1,7 @@
 <h1 align="center">你好，我是 Sue / 苏业建 👋</h1>
 
 <p align="center">
-  <b>SuDuo 速舵作者 · AI Agent 工程化 · 后端架构与技术管理</b><br>
+  <b>SuDuo 速舵作者 · AI Agent 工程师 &amp; FDE</b><br>
   <sub>7 年以上系统开发经验 · 3 年团队管理经验 · PMP · 广州</sub>
 </p>
 
@@ -12,7 +12,9 @@
   <a href="mailto:im.suyejian@gmail.com">联系我</a>
 </p>
 
-我做 AI 开发工具，也做支撑真实业务的后端系统。目前重点投入 **SuDuo（速舵）**：把团队需求协作与本机 AI 编程衔接起来，让需求讨论、开发实施和审查验证进入同一条工作流程。
+我以 **FDE（Forward Deployed Engineer）** 的方式推进 AI 落地：从理解业务问题出发，完成方案设计、开发、部署与持续迭代。
+
+目前重点投入 **SuDuo（速舵）**：把团队需求协作与本机 AI 编程衔接起来，让需求讨论、开发实施和审查验证进入同一条工作流程。
 
 ## 当前重点：[SuDuo · 速舵](https://github.com/Im-Sue/suduo-workbench)
 
@@ -62,6 +64,6 @@
 
 ## 联系我
 
-欢迎交流 **AI 工程岗位、开发工具合作，以及 Agent 在真实团队中的落地实践**。
+欢迎交流 **AI Agent Engineer / FDE 岗位、开发工具合作，以及 Agent 在真实团队中的落地实践**。
 
 [邮箱](mailto:im.suyejian@gmail.com) · [Telegram @Sue_muyu](https://t.me/Sue_muyu) · 微信：`sueyj_258`

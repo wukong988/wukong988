@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sue 👋</h1>
 
 <p align="center">
-  <b>Creator of SuDuo · AI Agent Engineering · Backend &amp; Tech Lead</b><br>
+  <b>Creator of SuDuo · AI Agent Engineer &amp; FDE</b><br>
   <sub>7+ years building systems · 3 years leading teams · PMP certified · Guangzhou, China</sub>
 </p>
 
@@ -12,7 +12,9 @@
   <a href="mailto:im.suyejian@gmail.com">Contact</a>
 </p>
 
-I build AI development tools and the backend systems behind real products. My current focus is **SuDuo (速舵)**: helping teams turn shared requirements into local AI coding sessions, with a clear path from discussion to implementation and review.
+I take a **Forward Deployed Engineer (FDE)** approach to AI: understand the business problem, build the solution, and carry it through deployment and iteration.
+
+My current focus is **SuDuo (速舵)**: helping teams turn shared requirements into local AI coding sessions, with a clear path from discussion to implementation and review.
 
 ## Building now: [SuDuo · 速舵](https://github.com/Im-Sue/suduo-workbench)
 
@@ -60,6 +62,6 @@ My earlier SU-CCB work explored how to structure AI collaboration. With SuDuo, m
 
 ## Let's connect
 
-Open to **AI engineering roles**, developer-tool collaborations and conversations about putting agents to work in real teams.
+Open to **AI Agent Engineer / FDE roles**, developer-tool collaborations and conversations about putting agents to work in real teams.
 
 [Email](mailto:im.suyejian@gmail.com) · [Telegram @Sue_muyu](https://t.me/Sue_muyu) · WeChat: `sueyj_258`
