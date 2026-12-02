@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="https://suduo.dev">速舵官网</a> ·
-  <a href="https://github.com/Im-Sue/suduo-workbench">主推项目</a> ·
-  <a href="https://github.com/Im-Sue/Im-Sue/blob/main/README.md">English</a> ·
+  <a href="https://github.com/wukong988/suduo-workbench">主推项目</a> ·
+  <a href="https://github.com/wukong988/wukong988/blob/main/README.md">English</a> ·
   <a href="mailto:im.suyejian@gmail.com">联系我</a>
 </p>
 
@@ -16,7 +16,7 @@
 
 目前重点投入 **SuDuo（速舵）**：把团队需求协作与本机 AI 编程衔接起来，让需求讨论、开发实施和审查验证进入同一条工作流程。
 
-## 当前重点：[SuDuo · 速舵](https://github.com/Im-Sue/suduo-workbench)
+## 当前重点：[SuDuo · 速舵](https://github.com/wukong988/suduo-workbench)
 
 > **AI sets the pace. Your team sets the course.**
 >
@@ -24,10 +24,10 @@
 
 面向团队的自部署需求协作平台与本机 AI 开发工作台。
 
-[![最新版本](https://img.shields.io/github/v/release/Im-Sue/suduo-workbench?label=SuDuo&color=3451D1)](https://github.com/Im-Sue/suduo-workbench/releases/latest)
-[![源码公开](https://img.shields.io/badge/source--available-PolyForm%20Noncommercial-596579)](https://github.com/Im-Sue/suduo-workbench/blob/main/LICENSE)
+[![最新版本](https://img.shields.io/github/v/release/wukong988/suduo-workbench?label=SuDuo&color=3451D1)](https://github.com/wukong988/suduo-workbench/releases/latest)
+[![源码公开](https://img.shields.io/badge/source--available-PolyForm%20Noncommercial-596579)](https://github.com/wukong988/suduo-workbench/blob/main/LICENSE)
 
-[![SuDuo 需求工作台：在需求、附件、讨论与动态旁直接衔接本机 AI 开发会话](assets/suduo-requirement.png)](https://github.com/Im-Sue/suduo-workbench)
+[![SuDuo 需求工作台：在需求、附件、讨论与动态旁直接衔接本机 AI 开发会话](assets/suduo-requirement.png)](https://github.com/wukong988/suduo-workbench)
 
 - **团队围绕同一份需求协作。** 需求、附件与讨论房间保存在团队自行部署的服务器上。
 - **从需求直接开始开发。** 拉起本机 Codex、Claude Code 或 OpenCode 会话，Agent 可以读取需求并回写结论。
@@ -36,9 +36,9 @@
 
 **macOS / Windows 客户端 · Linux + Docker 服务端 · 中英双语 · 早期体验阶段**
 
-[查看项目 →](https://github.com/Im-Sue/suduo-workbench) · [官网](https://suduo.dev) · [下载客户端](https://github.com/Im-Sue/suduo-workbench/releases/latest) · [中文文档](https://github.com/Im-Sue/suduo-workbench/blob/main/README.zh-CN.md)
+[查看项目 →](https://github.com/wukong988/suduo-workbench) · [官网](https://suduo.dev) · [下载客户端](https://github.com/wukong988/suduo-workbench/releases/latest) · [中文文档](https://github.com/wukong988/suduo-workbench/blob/main/README.zh-CN.md)
 
-<sub>SuDuo 采用 PolyForm Noncommercial 1.0.0 许可证，属于源码公开项目。企业可直接开始使用，并在 30 天内登记，目前登记免费。详见<a href="https://github.com/Im-Sue/suduo-workbench/blob/main/COMMERCIAL.zh-CN.md">商业使用说明</a>。</sub>
+<sub>SuDuo 采用 PolyForm Noncommercial 1.0.0 许可证，属于源码公开项目。企业可直接开始使用，并在 30 天内登记，目前登记免费。详见<a href="https://github.com/wukong988/suduo-workbench/blob/main/COMMERCIAL.zh-CN.md">商业使用说明</a>。</sub>
 
 ## 我的经验
 
@@ -55,10 +55,10 @@
 
 | 项目 | 主要方向 |
 | --- | --- |
-| **[SuDuo 速舵](https://github.com/Im-Sue/suduo-workbench)** — 当前重点 | 团队需求协作、本机 AI 开发与多 Agent 协同。 |
-| [realtime_translator](https://github.com/Im-Sue/realtime_translator) | 面向线上交流与会议的中英文实时同声传译。 |
-| [SU-CCB](https://github.com/Im-Sue/SU-CCB) — 此前实践 | Claude + Codex 协作协议、审批门与可审计的工程流程。 |
-| [ZKVote](https://github.com/Im-Sue/ZKVote) | 基于零知识证明的匿名投票合约。 |
+| **[SuDuo 速舵](https://github.com/wukong988/suduo-workbench)** — 当前重点 | 团队需求协作、本机 AI 开发与多 Agent 协同。 |
+| [realtime_translator](https://github.com/wukong988/realtime_translator) | 面向线上交流与会议的中英文实时同声传译。 |
+| [SU-CCB](https://github.com/wukong988/SU-CCB) — 此前实践 | Claude + Codex 协作协议、审批门与可审计的工程流程。 |
+| [ZKVote](https://github.com/wukong988/ZKVote) | 基于零知识证明的匿名投票合约。 |
 
 此前，我通过 SU-CCB 探索 AI 协作的工程规范；现在，我把重点放在 SuDuo，让 AI 辅助开发融入团队日常工作。
 

@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="https://suduo.dev">SuDuo Website</a> ·
-  <a href="https://github.com/Im-Sue/suduo-workbench">Featured Project</a> ·
-  <a href="https://github.com/Im-Sue/Im-Sue/blob/main/README.zh-CN.md">中文介绍</a> ·
+  <a href="https://github.com/wukong988/suduo-workbench">Featured Project</a> ·
+  <a href="https://github.com/wukong988/wukong988/blob/main/README.zh-CN.md">中文介绍</a> ·
   <a href="mailto:im.suyejian@gmail.com">Contact</a>
 </p>
 
@@ -16,16 +16,16 @@ I take a **Forward Deployed Engineer (FDE)** approach to AI: understand the busi
 
 My current focus is **SuDuo (速舵)**: helping teams turn shared requirements into local AI coding sessions, with a clear path from discussion to implementation and review.
 
-## Building now: [SuDuo · 速舵](https://github.com/Im-Sue/suduo-workbench)
+## Building now: [SuDuo · 速舵](https://github.com/wukong988/suduo-workbench)
 
 > **AI sets the pace. Your team sets the course.**
 
 A self-hosted requirements workspace and local AI development workbench for teams.
 
-[![Latest release](https://img.shields.io/github/v/release/Im-Sue/suduo-workbench?label=SuDuo&color=3451D1)](https://github.com/Im-Sue/suduo-workbench/releases/latest)
-[![Source available](https://img.shields.io/badge/source--available-PolyForm%20Noncommercial-596579)](https://github.com/Im-Sue/suduo-workbench/blob/main/LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/wukong988/suduo-workbench?label=SuDuo&color=3451D1)](https://github.com/wukong988/suduo-workbench/releases/latest)
+[![Source available](https://img.shields.io/badge/source--available-PolyForm%20Noncommercial-596579)](https://github.com/wukong988/suduo-workbench/blob/main/LICENSE)
 
-[![SuDuo requirement workspace: discussion, attachments and activity alongside local AI coding sessions](assets/suduo-requirement.png)](https://github.com/Im-Sue/suduo-workbench)
+[![SuDuo requirement workspace: discussion, attachments and activity alongside local AI coding sessions](assets/suduo-requirement.png)](https://github.com/wukong988/suduo-workbench)
 
 - **Keep the team on the same page.** Requirements, attachments and discussion rooms on a server your team controls.
 - **Start coding from a requirement.** Launch a local session with Codex, Claude Code or OpenCode, with tools to read the requirement and record conclusions.
@@ -34,9 +34,9 @@ A self-hosted requirements workspace and local AI development workbench for team
 
 **macOS & Windows clients · Linux + Docker server · English / 简体中文 · Early access**
 
-[Explore the project →](https://github.com/Im-Sue/suduo-workbench) · [Website](https://suduo.dev) · [Download](https://github.com/Im-Sue/suduo-workbench/releases/latest) · [中文文档](https://github.com/Im-Sue/suduo-workbench/blob/main/README.zh-CN.md)
+[Explore the project →](https://github.com/wukong988/suduo-workbench) · [Website](https://suduo.dev) · [Download](https://github.com/wukong988/suduo-workbench/releases/latest) · [中文文档](https://github.com/wukong988/suduo-workbench/blob/main/README.zh-CN.md)
 
-<sub>SuDuo is source-available under PolyForm Noncommercial 1.0.0. Companies can start using it and register within 30 days; registration is currently free. See <a href="https://github.com/Im-Sue/suduo-workbench/blob/main/COMMERCIAL.md">commercial use</a>.</sub>
+<sub>SuDuo is source-available under PolyForm Noncommercial 1.0.0. Companies can start using it and register within 30 days; registration is currently free. See <a href="https://github.com/wukong988/suduo-workbench/blob/main/COMMERCIAL.md">commercial use</a>.</sub>
 
 ## What I bring
 
@@ -53,10 +53,10 @@ A self-hosted requirements workspace and local AI development workbench for team
 
 | Project | What it explores |
 | --- | --- |
-| **[SuDuo](https://github.com/Im-Sue/suduo-workbench)** — current focus | Team requirements, local AI coding and collaboration between agents. |
-| [realtime_translator](https://github.com/Im-Sue/realtime_translator) | Real-time Chinese ↔ English interpretation for online conversations and meetings. |
-| [SU-CCB](https://github.com/Im-Sue/SU-CCB) — earlier work | Claude + Codex collaboration protocols, approval gates and auditable engineering workflows. |
-| [ZKVote](https://github.com/Im-Sue/ZKVote) | An anonymous voting contract using zero-knowledge proofs. |
+| **[SuDuo](https://github.com/wukong988/suduo-workbench)** — current focus | Team requirements, local AI coding and collaboration between agents. |
+| [realtime_translator](https://github.com/wukong988/realtime_translator) | Real-time Chinese ↔ English interpretation for online conversations and meetings. |
+| [SU-CCB](https://github.com/wukong988/SU-CCB) — earlier work | Claude + Codex collaboration protocols, approval gates and auditable engineering workflows. |
+| [ZKVote](https://github.com/wukong988/ZKVote) | An anonymous voting contract using zero-knowledge proofs. |
 
 My earlier SU-CCB work explored how to structure AI collaboration. With SuDuo, my focus is on making AI-assisted development part of a team's everyday workflow.
 
